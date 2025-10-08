@@ -12,7 +12,25 @@ import Alamofire
 actor APIClient {
     static let shared = APIClient()
     
-    private init() {}
+    // Custom Alamofire Session used for all requests.
+    // In DEBUG builds, it attaches APIEventLogger as EventMonitor for logging.
+    private let session: Session
+
+    private init() {
+        let configuration = URLSessionConfiguration.af.default
+        configuration.requestCachePolicy = .useProtocolCachePolicy
+        configuration.timeoutIntervalForRequest = 30
+        configuration.timeoutIntervalForResource = 60
+
+        #if DEBUG
+        let monitors: [any EventMonitor] = [APIEventLogger()]
+        #else
+        let monitors: [any EventMonitor] = []
+        #endif
+
+        self.session = Session(configuration: configuration,
+                               eventMonitors: monitors)
+    }
     
     /// Generic request method to fetch and decode data from given endpoint
     /// - Parameter endpoint: JikanEndpoint to request
@@ -24,7 +42,7 @@ actor APIClient {
             throw URLError(.badURL)
         }
         
-        let dataTask = AF.request(
+        let dataTask = session.request(
             url,
             method: endpoint.method,
             parameters: endpoint.parameters,
@@ -51,3 +69,4 @@ actor APIClient {
         }
     }
 }
+
