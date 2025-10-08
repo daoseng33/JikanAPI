@@ -5,22 +5,32 @@ import PackageDescription
 
 let package = Package(
     name: "JikanAPI",
+    defaultLocalization: "en",
+    platforms: [
+        .iOS(.v17),
+        .macOS(.v14),
+        .tvOS(.v17),
+        .watchOS(.v10)
+    ],
     products: [
-        // Products define the executables and libraries a package produces, making them visible to other packages.
         .library(
             name: "JikanAPI",
             targets: ["JikanAPI"]
-        ),
+        )
+    ],
+    dependencies: [
+        .package(url: "https://github.com/Alamofire/Alamofire.git", from: "5.10.2")
     ],
     targets: [
-        // Targets are the basic building blocks of a package, defining a module or a test suite.
-        // Targets can depend on other targets in this package and products from dependencies.
         .target(
-            name: "JikanAPI"
+            name: "JikanAPI",
+            dependencies: [
+                .product(name: "Alamofire", package: "Alamofire")
+            ]
         ),
         .testTarget(
             name: "JikanAPITests",
             dependencies: ["JikanAPI"]
-        ),
+        )
     ]
 )
