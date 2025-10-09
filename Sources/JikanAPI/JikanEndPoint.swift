@@ -9,10 +9,10 @@ import Foundation
 import Alamofire
 
 /// Enum to manage all Jikan API endpoints
-public enum JikanEndpoint {
+public enum JikanEndpoint: Sendable {
     public static let baseURL = "https://api.jikan.moe/v4"
     
-    case topAnime(page: Int)
+    case topAnime(parameter: TopAnimeParameter)
     
     // Base path without query string
     private var path: String {
@@ -35,11 +35,32 @@ public enum JikanEndpoint {
         }
     }
     
-    // URL or body parameters for the request
-    var parameters: Parameters? {
+    var parameters: [String: String]? {
         switch self {
-        case .topAnime(let page):
-            return ["page": page]
+        case .topAnime(let parameter):
+            var params: [String: String] = ["page": String(parameter.page)]
+            
+            if let limit = parameter.limit {
+                params["limit"] = String(limit)
+            }
+            
+            if let type = parameter.type {
+                params["type"] = type.rawValue
+            }
+            
+            if let filter = parameter.filter {
+                params["filter"] = filter.rawValue
+            }
+            
+            if let rating = parameter.rating {
+                params["rating"] = rating.rawValue
+            }
+            
+            if let sfw = parameter.sfw {
+                params["sfw"] = sfw ? "true" : "false"
+            }
+            
+            return params
         }
     }
     
@@ -59,3 +80,4 @@ public enum JikanEndpoint {
         }
     }
 }
+
