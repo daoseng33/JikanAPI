@@ -23,7 +23,6 @@ final class APIEventLogger: EventMonitor {
         print(log)
     }
 
-    // 簡單：解析完成後印出狀態碼/Headers/Response Body
     func request<Value: Sendable>(_ request: DataRequest, didParseResponse response: DataResponse<Value, AFError>) {
         let urlString = request.request?.url?.absoluteString ?? "nil"
         let status = response.response?.statusCode ?? -1
