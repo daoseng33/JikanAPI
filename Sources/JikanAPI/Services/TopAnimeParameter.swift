@@ -1,5 +1,5 @@
 //
-//  File.swift
+//  TopAnimeParameter.swift
 //  JikanAPI
 //
 //  Created by Ray Chen on 2025/10/9.
@@ -8,7 +8,7 @@
 import Foundation
 
 public struct TopAnimeParameter: Sendable {
-    public var type: Type?
+    public var type: AnimeType?
     public var filter: Filter?
     public var rating: Rating?
     public var sfw: Bool?
@@ -16,7 +16,7 @@ public struct TopAnimeParameter: Sendable {
     public var limit: Int?
     
     public init(
-        type: Type? = nil,
+        type: AnimeType? = nil,
         filter: Filter? = nil,
         rating: Rating? = nil,
         sfw: Bool? = nil,
@@ -33,7 +33,7 @@ public struct TopAnimeParameter: Sendable {
 }
 
 public extension TopAnimeParameter {
-    enum `Type`: String, CaseIterable, Sendable {
+    enum AnimeType: String, CaseIterable, Sendable {
         case tv
         case movie
         case ova
