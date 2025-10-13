@@ -1,0 +1,302 @@
+{
+  "data": [
+    {
+      "mal_id": 620,
+      "url": "string",
+      "images": {
+        "jpg": {
+          "image_url": "string",
+          "small_image_url": "string",
+          "large_image_url": "string"
+        },
+        "webp": {
+          "image_url": "string",
+          "small_image_url": "string",
+          "large_image_url": "string"
+        }
+      },
+      "approved": false,
+      "titles": [
+        {
+          "type": "string",
+          "title": "string"
+        },
+        {
+          "type": "string",
+          "title": "string"
+        }
+      ],
+      "title": "string",
+      "title_english": "string",
+      "title_japanese": "string",
+      "type": "Manhua",
+      "chapters": 2203,
+      "volumes": 3296,
+      "status": "Discontinued",
+      "publishing": false,
+      "published": {
+        "from": "string",
+        "to": "string",
+        "prop": {
+          "from": {
+            "day": 1422,
+            "month": 1998,
+            "year": 5029
+          },
+          "to": {
+            "day": 204,
+            "month": 7021,
+            "year": 2086
+          },
+          "string": "string"
+        }
+      },
+      "score": 1082.6350216661563,
+      "scored_by": 8945,
+      "rank": 4369,
+      "popularity": 6563,
+      "members": 9188,
+      "favorites": 9007,
+      "synopsis": "string",
+      "background": "string",
+      "authors": [
+        {
+          "mal_id": 4373,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 2654,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ],
+      "serializations": [
+        {
+          "mal_id": 8518,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 8867,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ],
+      "genres": [
+        {
+          "mal_id": 859,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 7056,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ],
+      "explicit_genres": [
+        {
+          "mal_id": 4096,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 139,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ],
+      "themes": [
+        {
+          "mal_id": 1881,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 3688,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ],
+      "demographics": [
+        {
+          "mal_id": 4174,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 9030,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ]
+    },
+    {
+      "mal_id": 1028,
+      "url": "string",
+      "images": {
+        "jpg": {
+          "image_url": "string",
+          "small_image_url": "string",
+          "large_image_url": "string"
+        },
+        "webp": {
+          "image_url": "string",
+          "small_image_url": "string",
+          "large_image_url": "string"
+        }
+      },
+      "approved": true,
+      "titles": [
+        {
+          "type": "string",
+          "title": "string"
+        },
+        {
+          "type": "string",
+          "title": "string"
+        }
+      ],
+      "title": "string",
+      "title_english": "string",
+      "title_japanese": "string",
+      "type": "Doujinshi",
+      "chapters": 7221,
+      "volumes": 4529,
+      "status": "Discontinued",
+      "publishing": true,
+      "published": {
+        "from": "string",
+        "to": "string",
+        "prop": {
+          "from": {
+            "day": 414,
+            "month": 1884,
+            "year": 1340
+          },
+          "to": {
+            "day": 5153,
+            "month": 6523,
+            "year": 7763
+          },
+          "string": "string"
+        }
+      },
+      "score": 1677.5757057536512,
+      "scored_by": 7535,
+      "rank": 8215,
+      "popularity": 8075,
+      "members": 4798,
+      "favorites": 8395,
+      "synopsis": "string",
+      "background": "string",
+      "authors": [
+        {
+          "mal_id": 255,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 9422,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ],
+      "serializations": [
+        {
+          "mal_id": 2573,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 6540,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ],
+      "genres": [
+        {
+          "mal_id": 9727,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 5913,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ],
+      "explicit_genres": [
+        {
+          "mal_id": 2608,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 4294,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ],
+      "themes": [
+        {
+          "mal_id": 2086,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 6903,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ],
+      "demographics": [
+        {
+          "mal_id": 5259,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        },
+        {
+          "mal_id": 6141,
+          "type": "string",
+          "name": "string",
+          "url": "string"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "last_visible_page": 5699,
+    "has_next_page": false,
+    "current_page": 7828,
+    "items": {
+      "count": 3593,
+      "total": 8257,
+      "per_page": 1288
+    }
+  }
+}

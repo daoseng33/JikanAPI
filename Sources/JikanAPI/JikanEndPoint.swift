@@ -13,12 +13,15 @@ public enum JikanEndpoint: Sendable {
     public static let baseURL = "https://api.jikan.moe/v4"
     
     case topAnime(parameter: TopAnimeParameter)
+    case topManga(parameter: TopMangaParameter)
     
     // Base path without query string
     private var path: String {
         switch self {
         case .topAnime:
             return "/top/anime"
+        case .topManga:
+            return "/top/manga"
         }
     }
     
@@ -30,7 +33,7 @@ public enum JikanEndpoint: Sendable {
     // HTTP method for the endpoint
     var method: HTTPMethod {
         switch self {
-        case .topAnime:
+        case .topAnime, .topManga:
             return .get
         }
     }
@@ -61,13 +64,29 @@ public enum JikanEndpoint: Sendable {
             }
             
             return params
+        case .topManga(let parameter):
+            var params: [String: String] = ["page": String(parameter.page)]
+            
+            if let limit = parameter.limit {
+                params["limit"] = String(limit)
+            }
+            
+            if let type = parameter.type {
+                params["type"] = type.rawValue
+            }
+            
+            if let filter = parameter.filter {
+                params["filter"] = filter.rawValue
+            }
+            
+            return params
         }
     }
     
     // Additional headers for the request
     var headers: HTTPHeaders? {
         switch self {
-        case .topAnime:
+        case .topAnime, .topManga:
             return nil
         }
     }
@@ -75,9 +94,8 @@ public enum JikanEndpoint: Sendable {
     // Encoding for the request (endpoint-defined)
     var encoding: ParameterEncoding {
         switch self {
-        case .topAnime:
+        case .topAnime, .topManga:
             return URLEncoding.default
         }
     }
 }
-

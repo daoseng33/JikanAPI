@@ -30,7 +30,10 @@ let package = Package(
         ),
         .testTarget(
             name: "JikanAPITests",
-            dependencies: ["JikanAPI"]
+            dependencies: ["JikanAPI"],
+            resources: [
+                .process("SampleData")
+            ]
         )
     ]
 )
