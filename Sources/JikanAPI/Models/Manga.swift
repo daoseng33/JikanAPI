@@ -22,7 +22,7 @@ public struct Manga: Decodable, Sendable {
     public let volumes: Int?
     public let status: String?
     public let publishing: Bool?
-    public let published: Published?
+    public let published: Aired?
     public let score: Double?
     public let scoredBy: Int?
     public let rank: Int?
@@ -53,7 +53,7 @@ public struct Manga: Decodable, Sendable {
         volumes: Int?,
         status: String?,
         publishing: Bool?,
-        published: Published?,
+        published: Aired?,
         score: Double?,
         scoredBy: Int?,
         rank: Int?,
@@ -99,8 +99,36 @@ public struct Manga: Decodable, Sendable {
         self.themes = themes
         self.demographics = demographics
     }
+    
+    private enum CodingKeys: String, CodingKey {
+        case malId = "mal_id"
+        case url
+        case images
+        case approved
+        case titles
+        case title
+        case titleEnglish = "title_english"
+        case titleJapanese = "title_japanese"
+        case titleSynonyms = "title_synonyms"
+        case type
+        case chapters
+        case volumes
+        case status
+        case publishing
+        case published
+        case score
+        case scoredBy = "scored_by"
+        case rank
+        case popularity
+        case members
+        case favorites
+        case synopsis
+        case background
+        case authors
+        case serializations
+        case genres
+        case explicitGenres = "explicit_genres"
+        case themes
+        case demographics
+    }
 }
-
-public typealias Published = Aired
-public typealias PublishedProp = AiredProp
-public typealias PublishedDateParts = AiredDateParts
